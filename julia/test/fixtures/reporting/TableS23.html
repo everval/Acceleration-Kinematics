@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>TableS23</title>
+<style>body{font:15px system-ui;margin:36px;color:#17212b}table{border-collapse:collapse;margin-bottom:28px}th,td{padding:7px 12px;text-align:right;border-bottom:1px solid #ddd;white-space:nowrap}th:first-child,td:first-child{text-align:left}h1{font-size:24px}h2{font-size:18px}</style>
+<h1>TableS23: Changepoint bootstrap diagnostics</h1>
+<p>Levels: &deg;C. Rates: &deg;C per decade. Accelerations: &deg;C per decade squared. Unrounded values are in the companion CSV file.</p>
+<h2>monthly</h2>
+<table><thead><tr><th>Dataset</th><th>AR(1)</th><th>MA(1)</th><th>Innovation SD</th><th>90% breakpoint range</th><th>Inside decade (%)</th></tr></thead><tbody>
+<tr><td>NASA</td><td>0.628</td><td>-0.263</td><td>0.099</td><td>[2009.38, 2017.71]</td><td>11.0</td></tr>
+<tr><td>NOAA</td><td>0.638</td><td>-0.241</td><td>0.085</td><td>[2009.38, 2016.84]</td><td>5.5</td></tr>
+<tr><td>HadCRUT5</td><td>0.666</td><td>-0.292</td><td>0.090</td><td>[2006.38, 2019.42]</td><td>22.1</td></tr>
+<tr><td>Berkeley Earth</td><td>0.575</td><td>-0.177</td><td>0.101</td><td>[2007.88, 2019.13]</td><td>20.3</td></tr>
+<tr><td>ERA5</td><td>0.713</td><td>-0.289</td><td>0.092</td><td>[2008.83, 2018.46]</td><td>15.5</td></tr>
+<tr><td>Arithmetic mean</td><td>0.661</td><td>-0.271</td><td>0.089</td><td>[2008.54, 2018.29]</td><td>13.6</td></tr>
+</tbody></table>
+<h2>annual</h2>
+<table><thead><tr><th>Dataset</th><th>AR(1)</th><th>MA(1)</th><th>Innovation SD</th><th>90% breakpoint range</th><th>Inside decade (%)</th></tr></thead><tbody>
+<tr><td>NASA</td><td>0.023</td><td>0.000</td><td>0.050</td><td>[2009.00, 2015.00]</td><td>0.0</td></tr>
+<tr><td>NOAA</td><td>-0.038</td><td>0.000</td><td>0.045</td><td>[2010.00, 2015.00]</td><td>0.0</td></tr>
+<tr><td>HadCRUT5</td><td>-0.118</td><td>0.000</td><td>0.049</td><td>[2008.00, 2015.00]</td><td>0.0</td></tr>
+<tr><td>Berkeley Earth</td><td>-0.139</td><td>0.000</td><td>0.050</td><td>[2009.00, 2015.00]</td><td>0.0</td></tr>
+<tr><td>ERA5</td><td>0.205</td><td>0.000</td><td>0.058</td><td>[2006.00, 2015.00]</td><td>0.0</td></tr>
+</tbody></table>

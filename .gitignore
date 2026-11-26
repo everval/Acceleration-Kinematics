@@ -1,0 +1,4 @@
+# Generated output (reproduce with run_all / validate_package)
+outputs/reproduced/
+outputs/reestimated/
+.DS_Store

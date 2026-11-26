@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or its results in research, please cite the paper below. Please also credit the data providers identified in DATA_SOURCES.md."
-title: "MATLAB replication package for Conventional trend models may understate the current rate of global warming"
+title: "Julia and MATLAB replication package for Conventional trend models may understate the current rate of global warming"
 type: software
 authors:
   - family-names: Bennedsen

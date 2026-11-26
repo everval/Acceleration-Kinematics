@@ -23,12 +23,32 @@ These checks use small bootstrap samples. The full 1,999-draw empirical fits and
 To repeat these checks from the extracted package:
 
 ```matlab
-cd replication
+cd matlab
 validate_package('saved')
 validate_package('smoke')
 ```
 
 For the independent audit, run `python validation/check_numerics.py` from the package root with NumPy and pandas installed. The saved state-space fits, intervals and Monte Carlo results are archived production output. The independent refits cover the other three estimators’ monthly point estimates.
+
+## Julia implementation
+
+On 25 November 2026 the package was reorganised so that it runs without MATLAB. The MATLAB code moved from `replication/` to `matlab/` with one path change (`matlab/private/estimate_item.m`). Julia 1.12 now covers estimation, rendering and validation (`julia/`). The following checks were run with Julia 1.12.6 and MATLAB R2026b:
+
+| Check | Evidence |
+|---|---|
+| Tables | Rendered from `outputs/saved`, the HTML and LaTeX of all 23 supplementary tables are identical to MATLAB's output. The single exception is the sentence naming companion files, because Julia writes no `.mat`. The unrounded CSVs are identical value for value. `julia/test/reporting_test.jl` keeps this check, using stored MATLAB output. |
+| Figures | All 13 figures were rendered with CairoMakie and compared by eye with the MATLAB exports. Data, intervals, annotations and crossing labels agree. Typography and tick placement follow CairoMakie. |
+| Engines | The Julia engine test suite (`julia/test/runtests.jl`) passed against reference numbers from MATLAB and `outputs/saved`. See `julia/README.md` for tolerances. |
+| Native Julia validation | `validate_package("saved")` and `validate_package("smoke")` both passed. Together they cover checksums for 273 files, all 36 items, their exports, the manuscript anchors, fresh kernel and quadratic point estimates, the DGP truths, DGP 3 construction and one replication of each parametric reference design. |
+| MATLAB after the move | `run_all('saved')` regenerated all 36 items from `matlab/`, and a re-estimation run staged its engines from `matlab/engines`. The MATLAB checksum steps (`verify_snapshot`, `file_sha256`) use Java's SHA-256. They need MATLAB with a Java runtime, which R2026b no longer bundles. The README explains how to install one. |
+
+The snapshot (`data/SNAPSHOT.csv`) now also covers the Julia sources and their pinned `Manifest.toml`. Before regeneration, every frozen input and archived result in the old snapshot was confirmed unchanged byte for byte. The regeneration command is `julia --project=julia julia/tools/update_snapshot.jl`.
+
+```sh
+julia --project=julia -e 'using Pkg; Pkg.instantiate()'
+julia --project=julia -e 'using KinematicsReplication; validate_package("saved"); validate_package("smoke")'
+julia --project=julia julia/test/runtests.jl
+```
 
 ## Public-deposit assessment
 

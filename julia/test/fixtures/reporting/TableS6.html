@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>TableS6</title>
+<style>body{font:15px system-ui;margin:36px;color:#17212b}table{border-collapse:collapse;margin-bottom:28px}th,td{padding:7px 12px;text-align:right;border-bottom:1px solid #ddd;white-space:nowrap}th:first-child,td:first-child{text-align:left}h1{font-size:24px}h2{font-size:18px}</style>
+<h1>TableS6: Simulation biases and Monte Carlo standard errors</h1>
+<p>Levels: &deg;C. Rates: &deg;C per decade. Accelerations: &deg;C per decade squared. Unrounded values are in the companion CSV file.</p>
+<h2>Warming level (degrees C)</h2>
+<table><thead><tr><th>DGP</th><th>Semiparametric</th><th>Nonparametric</th><th>Quadratic</th><th>Changepoint</th></tr></thead><tbody>
+<tr><td>zero</td><td>0.000 (0.001)</td><td>-0.001 (0.002)</td><td>-0.002 (0.001)</td><td>-0.002 (0.002)</td></tr>
+<tr><td>ramp</td><td>-0.011 (0.001)</td><td>-0.002 (0.002)</td><td>-0.022 (0.001)</td><td>-0.121 (0.001)</td></tr>
+<tr><td>NASA_smoothed</td><td>-0.019 (0.001)</td><td>-0.007 (0.002)</td><td>-0.079 (0.001)</td><td>-0.020 (0.002)</td></tr>
+<tr><td>NASA_quadratic</td><td>0.000 (0.001)</td><td>-0.001 (0.002)</td><td>-0.002 (0.001)</td><td>-0.010 (0.001)</td></tr>
+<tr><td>NASA_changepoint</td><td>-0.040 (0.001)</td><td>0.015 (0.002)</td><td>-0.059 (0.001)</td><td>0.007 (0.002)</td></tr>
+</tbody></table>
+<h2>Warming rate (degrees C / decade)</h2>
+<table><thead><tr><th>DGP</th><th>Semiparametric</th><th>Nonparametric</th><th>Quadratic</th><th>Changepoint</th></tr></thead><tbody>
+<tr><td>zero</td><td>0.000 (0.000)</td><td>-0.001 (0.004)</td><td>-0.001 (0.001)</td><td>-0.001 (0.003)</td></tr>
+<tr><td>ramp</td><td>-0.024 (0.001)</td><td>-0.007 (0.004)</td><td>-0.049 (0.001)</td><td>-0.278 (0.001)</td></tr>
+<tr><td>NASA_smoothed</td><td>-0.063 (0.002)</td><td>-0.032 (0.004)</td><td>-0.211 (0.001)</td><td>-0.104 (0.004)</td></tr>
+<tr><td>NASA_quadratic</td><td>0.000 (0.000)</td><td>-0.001 (0.004)</td><td>-0.001 (0.001)</td><td>-0.024 (0.002)</td></tr>
+<tr><td>NASA_changepoint</td><td>-0.031 (0.002)</td><td>0.086 (0.004)</td><td>-0.081 (0.001)</td><td>0.027 (0.003)</td></tr>
+</tbody></table>
+<h2>Acceleration (degrees C / decade^2)</h2>
+<table><thead><tr><th>DGP</th><th>Semiparametric</th><th>Nonparametric</th><th>Quadratic</th><th>Changepoint</th></tr></thead><tbody>
+<tr><td>zero</td><td>0.000 (0.000)</td><td>-0.001 (0.003)</td><td>0.000 (0.000)</td><td>0.000 (0.000)</td></tr>
+<tr><td>ramp</td><td>-0.027 (0.001)</td><td>-0.017 (0.003)</td><td>-0.044 (0.000)</td><td>-0.229 (0.000)</td></tr>
+<tr><td>NASA_smoothed</td><td>-0.073 (0.002)</td><td>-0.053 (0.003)</td><td>-0.192 (0.000)</td><td>-0.229 (0.000)</td></tr>
+<tr><td>NASA_quadratic</td><td>0.000 (0.000)</td><td>-0.001 (0.003)</td><td>0.000 (0.000)</td><td>-0.035 (0.000)</td></tr>
+<tr><td>NASA_changepoint</td><td>0.070 (0.001)</td><td>0.146 (0.003)</td><td>0.032 (0.000)</td><td>0.000 (0.000)</td></tr>
+</tbody></table>
+<h2>Past-decade average acceleration (degrees C / decade^2)</h2>
+<table><thead><tr><th>DGP</th><th>Semiparametric</th><th>Nonparametric</th><th>Quadratic</th><th>Changepoint</th></tr></thead><tbody>
+<tr><td>zero</td><td>0.000 (0.000)</td><td>-0.001 (0.003)</td><td>0.000 (0.000)</td><td>-0.002 (0.003)</td></tr>
+<tr><td>ramp</td><td>-0.019 (0.001)</td><td>-0.009 (0.003)</td><td>-0.036 (0.000)</td><td>-0.222 (0.000)</td></tr>
+<tr><td>NASA_smoothed</td><td>-0.067 (0.002)</td><td>-0.046 (0.003)</td><td>-0.183 (0.000)</td><td>-0.114 (0.006)</td></tr>
+<tr><td>NASA_quadratic</td><td>0.000 (0.000)</td><td>-0.001 (0.003)</td><td>0.000 (0.000)</td><td>-0.021 (0.002)</td></tr>
+<tr><td>NASA_changepoint</td><td>0.070 (0.001)</td><td>0.150 (0.003)</td><td>0.032 (0.000)</td><td>0.073 (0.005)</td></tr>
+</tbody></table>

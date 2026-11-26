@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>TableS9</title>
+<style>body{font:15px system-ui;margin:36px;color:#17212b}table{border-collapse:collapse;margin-bottom:28px}th,td{padding:7px 12px;text-align:right;border-bottom:1px solid #ddd;white-space:nowrap}th:first-child,td:first-child{text-align:left}h1{font-size:24px}h2{font-size:18px}</style>
+<h1>TableS9: Annual-data robustness</h1>
+<p>Levels: &deg;C. Rates: &deg;C per decade. Accelerations: &deg;C per decade squared. Unrounded values are in the companion CSV file.</p>
+<h2>Warming level (degrees C)</h2>
+<table><thead><tr><th>Dataset</th><th>Semiparametric estimate</th><th>Semiparametric 90% interval</th><th>Nonparametric estimate</th><th>Nonparametric 90% interval</th><th>Quadratic estimate</th><th>Quadratic 90% interval</th><th>Changepoint estimate</th><th>Changepoint 90% interval</th></tr></thead><tbody>
+<tr><td>NASA</td><td>1.417</td><td>[1.338, 1.516]</td><td>1.436</td><td>[1.357, 1.495]</td><td>1.356</td><td>[1.306, 1.407]</td><td>1.404</td><td>[1.358, 1.449]</td></tr>
+<tr><td>NOAA</td><td>1.396</td><td>[1.330, 1.480]</td><td>1.412</td><td>[1.347, 1.472]</td><td>1.345</td><td>[1.301, 1.389]</td><td>1.397</td><td>[1.357, 1.437]</td></tr>
+<tr><td>HadCRUT5</td><td>1.366</td><td>[1.307, 1.453]</td><td>1.393</td><td>[1.319, 1.451]</td><td>1.323</td><td>[1.278, 1.367]</td><td>1.368</td><td>[1.324, 1.407]</td></tr>
+<tr><td>Berkeley Earth</td><td>1.379</td><td>[1.317, 1.470]</td><td>1.404</td><td>[1.330, 1.467]</td><td>1.328</td><td>[1.281, 1.376]</td><td>1.382</td><td>[1.339, 1.419]</td></tr>
+<tr><td>ERA5</td><td>1.430</td><td>[1.386, 1.499]</td><td>1.467</td><td>[1.386, 1.534]</td><td>1.384</td><td>[1.334, 1.435]</td><td>1.446</td><td>[1.376, 1.511]</td></tr>
+<tr><td>Cross-dataset mean</td><td>1.398</td><td>--</td><td>1.422</td><td>--</td><td>1.347</td><td>--</td><td>1.399</td><td>--</td></tr>
+</tbody></table>
+<h2>Warming rate (degrees C / decade)</h2>
+<table><thead><tr><th>Dataset</th><th>Semiparametric estimate</th><th>Semiparametric 90% interval</th><th>Nonparametric estimate</th><th>Nonparametric 90% interval</th><th>Quadratic estimate</th><th>Quadratic 90% interval</th><th>Changepoint estimate</th><th>Changepoint 90% interval</th></tr></thead><tbody>
+<tr><td>NASA</td><td>0.453</td><td>[0.312, 0.674]</td><td>0.539</td><td>[0.314, 0.629]</td><td>0.283</td><td>[0.249, 0.317]</td><td>0.356</td><td>[0.292, 0.425]</td></tr>
+<tr><td>NOAA</td><td>0.419</td><td>[0.282, 0.602]</td><td>0.471</td><td>[0.307, 0.590]</td><td>0.279</td><td>[0.251, 0.308]</td><td>0.359</td><td>[0.305, 0.422]</td></tr>
+<tr><td>HadCRUT5</td><td>0.386</td><td>[0.286, 0.569]</td><td>0.481</td><td>[0.275, 0.579]</td><td>0.256</td><td>[0.226, 0.285]</td><td>0.330</td><td>[0.260, 0.384]</td></tr>
+<tr><td>Berkeley Earth</td><td>0.411</td><td>[0.300, 0.612]</td><td>0.495</td><td>[0.294, 0.610]</td><td>0.258</td><td>[0.226, 0.289]</td><td>0.343</td><td>[0.278, 0.395]</td></tr>
+<tr><td>ERA5</td><td>0.414</td><td>[0.354, 0.553]</td><td>0.531</td><td>[0.310, 0.645]</td><td>0.298</td><td>[0.266, 0.330]</td><td>0.402</td><td>[0.291, 0.484]</td></tr>
+<tr><td>Cross-dataset mean</td><td>0.416</td><td>--</td><td>0.503</td><td>--</td><td>0.275</td><td>--</td><td>0.358</td><td>--</td></tr>
+</tbody></table>
+<h2>Acceleration (degrees C / decade^2)</h2>
+<table><thead><tr><th>Dataset</th><th>Semiparametric estimate</th><th>Semiparametric 90% interval</th><th>Nonparametric estimate</th><th>Nonparametric 90% interval</th><th>Quadratic estimate</th><th>Quadratic 90% interval</th><th>Changepoint estimate</th><th>Changepoint 90% interval</th></tr></thead><tbody>
+<tr><td>NASA</td><td>0.180</td><td>[-0.035, 0.492]</td><td>0.256</td><td>[0.031, 0.338]</td><td>0.032</td><td>[0.022, 0.043]</td><td>0.000</td><td>--</td></tr>
+<tr><td>NOAA</td><td>0.143</td><td>[-0.081, 0.404]</td><td>0.180</td><td>[0.027, 0.293]</td><td>0.034</td><td>[0.025, 0.043]</td><td>0.000</td><td>--</td></tr>
+<tr><td>HadCRUT5</td><td>0.134</td><td>[-0.032, 0.369]</td><td>0.216</td><td>[0.014, 0.305]</td><td>0.022</td><td>[0.013, 0.032]</td><td>0.000</td><td>--</td></tr>
+<tr><td>Berkeley Earth</td><td>0.151</td><td>[-0.035, 0.416]</td><td>0.219</td><td>[0.022, 0.330]</td><td>0.022</td><td>[0.012, 0.032]</td><td>0.000</td><td>--</td></tr>
+<tr><td>ERA5</td><td>0.124</td><td>[0.034, 0.285]</td><td>0.227</td><td>[0.008, 0.333]</td><td>0.034</td><td>[0.023, 0.044]</td><td>0.000</td><td>--</td></tr>
+<tr><td>Cross-dataset mean</td><td>0.147</td><td>--</td><td>0.220</td><td>--</td><td>0.029</td><td>--</td><td>0.000</td><td>--</td></tr>
+</tbody></table>
+<h2>Past-decade average acceleration (degrees C / decade^2)</h2>
+<table><thead><tr><th>Dataset</th><th>Semiparametric estimate</th><th>Semiparametric 90% interval</th><th>Nonparametric estimate</th><th>Nonparametric 90% interval</th><th>Quadratic estimate</th><th>Quadratic 90% interval</th><th>Changepoint estimate</th><th>Changepoint 90% interval</th></tr></thead><tbody>
+<tr><td>NASA</td><td>0.173</td><td>[0.040, 0.387]</td><td>0.251</td><td>[0.038, 0.325]</td><td>0.032</td><td>[0.022, 0.043]</td><td>0.000</td><td>[0.000, 0.000]</td></tr>
+<tr><td>NOAA</td><td>0.141</td><td>[0.001, 0.318]</td><td>0.183</td><td>[0.033, 0.283]</td><td>0.034</td><td>[0.025, 0.043]</td><td>0.000</td><td>[0.000, 0.000]</td></tr>
+<tr><td>HadCRUT5</td><td>0.130</td><td>[0.029, 0.300]</td><td>0.213</td><td>[0.021, 0.295]</td><td>0.022</td><td>[0.013, 0.032]</td><td>0.000</td><td>[0.000, 0.000]</td></tr>
+<tr><td>Berkeley Earth</td><td>0.147</td><td>[0.036, 0.337]</td><td>0.217</td><td>[0.028, 0.316]</td><td>0.022</td><td>[0.012, 0.032]</td><td>0.000</td><td>[0.000, 0.000]</td></tr>
+<tr><td>ERA5</td><td>0.122</td><td>[0.067, 0.245]</td><td>0.225</td><td>[0.014, 0.319]</td><td>0.034</td><td>[0.023, 0.044]</td><td>0.000</td><td>[0.000, 0.000]</td></tr>
+<tr><td>Cross-dataset mean</td><td>0.143</td><td>--</td><td>0.218</td><td>--</td><td>0.029</td><td>--</td><td>0.000</td><td>--</td></tr>
+</tbody></table>

@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>TableS7</title>
+<style>body{font:15px system-ui;margin:36px;color:#17212b}table{border-collapse:collapse;margin-bottom:28px}th,td{padding:7px 12px;text-align:right;border-bottom:1px solid #ddd;white-space:nowrap}th:first-child,td:first-child{text-align:left}h1{font-size:24px}h2{font-size:18px}</style>
+<h1>TableS7: Coverage under the common NASA-smoothed path</h1>
+<p>Levels: &deg;C. Rates: &deg;C per decade. Accelerations: &deg;C per decade squared. Unrounded values are in the companion CSV file.</p>
+<h2>Semiparametric</h2>
+<table><thead><tr><th>Estimand</th><th>Coverage</th><th>MC s.e.</th><th>Below</th><th>Above</th></tr></thead><tbody>
+<tr><td>x_T</td><td>0.850</td><td>0.018</td><td>0.035</td><td>0.115</td></tr>
+<tr><td>v_T</td><td>0.800</td><td>0.020</td><td>0.030</td><td>0.170</td></tr>
+<tr><td>a_T</td><td>0.958</td><td>0.010</td><td>0.010</td><td>0.033</td></tr>
+<tr><td>average_a_past_decade</td><td>0.815</td><td>0.019</td><td>0.023</td><td>0.163</td></tr>
+</tbody></table>
+<h2>Nonparametric</h2>
+<table><thead><tr><th>Estimand</th><th>Coverage</th><th>MC s.e.</th><th>Below</th><th>Above</th></tr></thead><tbody>
+<tr><td>x_T</td><td>0.850</td><td>0.018</td><td>0.033</td><td>0.118</td></tr>
+<tr><td>v_T</td><td>0.865</td><td>0.017</td><td>0.000</td><td>0.135</td></tr>
+<tr><td>a_T</td><td>0.828</td><td>0.019</td><td>0.000</td><td>0.173</td></tr>
+<tr><td>average_a_past_decade</td><td>0.840</td><td>0.018</td><td>0.000</td><td>0.160</td></tr>
+</tbody></table>
+<h2>Quadratic</h2>
+<table><thead><tr><th>Estimand</th><th>Coverage</th><th>MC s.e.</th><th>Below</th><th>Above</th></tr></thead><tbody>
+<tr><td>x_T</td><td>0.193</td><td>0.020</td><td>0.000</td><td>0.808</td></tr>
+<tr><td>v_T</td><td>0.000</td><td>0.000</td><td>0.000</td><td>1.000</td></tr>
+<tr><td>a_T</td><td>0.000</td><td>0.000</td><td>0.000</td><td>1.000</td></tr>
+<tr><td>average_a_past_decade</td><td>0.000</td><td>0.000</td><td>0.000</td><td>1.000</td></tr>
+</tbody></table>
+<h2>Changepoint</h2>
+<table><thead><tr><th>Estimand</th><th>Coverage</th><th>MC s.e.</th><th>Below</th><th>Above</th></tr></thead><tbody>
+<tr><td>x_T</td><td>0.750</td><td>0.022</td><td>0.045</td><td>0.205</td></tr>
+<tr><td>v_T</td><td>0.495</td><td>0.025</td><td>0.020</td><td>0.485</td></tr>
+<tr><td>a_T</td><td>--</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>average_a_past_decade</td><td>0.553</td><td>0.025</td><td>0.053</td><td>0.395</td></tr>
+</tbody></table>

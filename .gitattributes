@@ -1,0 +1,9 @@
+# Keep line endings stable so data/SNAPSHOT.csv checksums hold on every platform
+* text=auto eol=lf
+*.mat binary
+*.jls binary
+*.png binary
+*.pdf binary
+# Frozen inputs and archived results are checksummed byte for byte: never convert them
+data/** -text
+outputs/saved/** -text
